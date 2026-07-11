@@ -1,0 +1,146 @@
+
+/*TODO EL DOCUMENTO*/
+*{box-sizing: border-box}
+h1, h2 {
+    font-family: "Abel";
+}
+h1 {
+    font-weight: 800;
+    text-transform: uppercase;
+}
+h2 {
+    font-weight: 700;
+}
+
+/* BODY */
+body{
+    margin: 0;
+    background-image: url(../img/fondo.png);
+    background-repeat: repeat;
+    display: flex;
+    justify-content: center;
+}
+
+/* CONTENEDOR*/
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+}
+
+/* HEADER y FOOTER*/
+header, footer {
+    background-color: rgba(0, 0, 139, 0.90);
+    border: 0.15rem solid black;
+    padding: 1rem;
+    text-align: center;
+    color: white; 
+
+}
+/* ESPACIO H1 y H2 ACHICADO */
+header h1 {
+    margin-bottom: 0.2rem
+}
+header h2 {
+    margin-top:0
+}
+
+/* ESPACIADO HEADER MAIN Y FOOTER */
+header, main {
+    margin-bottom: 10px;
+}
+
+/* MENU DE NAVEGACIÓN */ 
+nav {
+    background-color: white;
+    padding: 0.5rem;
+}
+/* BULLETS y ESPACIADO AUTOMÁTICO*/
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    
+}
+/* DISPLAY UNO AL LADO DEL OTRO */
+nav li {
+    display: inline-block;
+}
+/* ASPECTO BOTONES */
+nav a {
+    font-size: 1.2rem;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    text-align: center;
+    display: block;
+}
+/* COMPORTAMIENTO LINKS: NORMAL */
+nav a:link {
+    background-color: rgb(0, 0, 139);
+    color: white;
+}
+/* VISITADO */
+nav a:visited {
+    background-color: rgb(0, 0, 139);
+    color: darkmagenta;
+}
+/* MOUSE SOBRE */
+nav a:hover {
+    background-color: darkslategray;
+    color: white;
+}
+/* LINK ACTIVO */
+nav a:active {
+    background-color: darkmagenta;
+    color: rgb(0, 0, 139);
+}
+
+.tresColumnas {
+    display: flex;
+    justify-content: center;
+}
+
+section {
+    background-color: rgba(175, 238, 238, 0.90);
+    border: 0.15rem solid black;
+    padding: 1.5rem;
+    flex: 1;
+    
+}
+
+.dosColumnas {
+    display: flex;
+}
+
+.columnaPrincipal {
+    flex: 2;
+}
+
+.columnaSecundaria {
+    flex: 1;
+}
+
+img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+}
+
+/* LINEAS HORIZONTALES COLOR Y GROSOR */
+hr {
+    border: none;
+    height: 0.2rem;
+    background-color: black;
+}
+
+/* ESTILOS MAIL */
+address a {
+    color: white;
+    font-style: italic;
+    text-decoration: none;
+}
+address a:hover {
+    color: green;
+    text-decoration: underline;
+}
