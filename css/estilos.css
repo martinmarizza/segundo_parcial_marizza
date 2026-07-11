@@ -2,7 +2,7 @@
 /*TODO EL DOCUMENTO*/
 *{box-sizing: border-box}
 h1, h2 {
-    font-family: "Abel";
+    font-family: "Abel", sans-serif;
 }
 h1 {
     font-weight: 800;
@@ -17,6 +17,7 @@ body{
     margin: 0;
     background-image: url(../img/fondo.png);
     background-repeat: repeat;
+    font-family: sans-serif;
     display: flex;
     justify-content: center;
 }
@@ -81,7 +82,7 @@ nav a:link {
 /* VISITADO */
 nav a:visited {
     background-color: rgb(0, 0, 139);
-    color: darkmagenta;
+    color: lime;
 }
 /* MOUSE SOBRE */
 nav a:hover {
@@ -112,11 +113,11 @@ section {
 }
 
 .columnaPrincipal {
-    flex: 2;
+    flex: 1;
 }
 
 .columnaSecundaria {
-    flex: 1;
+    flex: 2;
 }
 
 img {
@@ -141,6 +142,42 @@ address a {
     text-decoration: none;
 }
 address a:hover {
-    color: green;
+    color: lime;
     text-decoration: underline;
+}
+
+/*ESTILOS BOTONES DATOS CURIOSOS Y GALERIA*/
+#botonDatoCurioso, #botonGaleria{
+    color: white;
+    background-color: rgb(0, 0, 139);
+}
+#botonDatoCurioso:active, #botonGaleria:active{
+    color: lime;
+    background-color: rgba(175, 238, 238, 0.90) ;
+}
+
+/*ESTILOS GENERADOS EN GALERIA*/ 
+#galeria img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+}
+#galeria img {
+    width: auto;
+    max-width: 250px;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+}
+#galeria article {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+#galeria article p {
+    margin: 1rem 0 0;
+    text-align: center;
 }
