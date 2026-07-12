@@ -57,7 +57,7 @@ botonGaleria.addEventListener("click", function () {
 
         articulosGaleria.forEach(function (articulo) {
 
-            articulo.style.backgroundColor = "darkblue";
+            articulo.style.backgroundColor = "darkslategray";
             articulo.style.color = "white";
             articulo.style.textAlign = "center";
             articulo.style.padding = "1rem";
@@ -66,7 +66,7 @@ botonGaleria.addEventListener("click", function () {
 
         imagenesGaleria.forEach(function (imagen) {
 
-            imagen.style.border = "0.3rem solid white";
+            imagen.style.border = "0.3rem solid black";
 
         });
 

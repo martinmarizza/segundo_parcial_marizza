@@ -100,12 +100,11 @@ nav a:active {
     justify-content: center;
 }
 
-section {
+section, #formularioRepositorio {
     background-color: rgba(175, 238, 238, 0.90);
     border: 0.15rem solid black;
     padding: 1.5rem;
     flex: 1;
-    
 }
 
 .dosColumnas {
@@ -158,26 +157,38 @@ address a:hover {
 
 /*ESTILOS GENERADOS EN GALERIA*/ 
 #galeria img {
-    width: auto;
-    max-width: 100%;
+    width: 100%;
+    max-width: 180px;
     height: auto;
     display: block;
-    margin: 1rem auto;
-}
-#galeria img {
-    width: auto;
-    max-width: 250px;
-    height: auto;
-    display: block;
-    margin: 1rem auto;
+    margin: 0 auto;
 }
 #galeria article {
     padding: 1rem;
     margin-bottom: 1rem;
     text-align: center;
+    width: 50%;
 }
 
 #galeria article p {
     margin: 1rem 0 0;
     text-align: center;
+}
+
+/*LAYOUT GALERIA*/
+#galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/*FORMULARIO REPOSITORIO*/
+label{
+    display:block;
+    margin-top:1rem;
+}
+fieldset {
+    border: 0.2rem solid black;
+    padding: 1rem;
+    margin-bottom: 1rem;
 }

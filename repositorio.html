@@ -20,11 +20,57 @@
                             <li><a href="repositorio.html">REPOSITORIO</a></li> 
                         </ul>
                     </nav>
-                </header>
+            </header>
 
+            <main id="formularioRepositorio">
+                <h2>REPOSITORIO DE GRABACIONES DIGITALES DE OBRAS MUSICALES</h2>
+                <p><strong>SISTEMA DE GESTIÓN</strong></p>
+                <hr>
+                <p>Primero configure el <strong>repositorio</strong>: ingrese la Cantidad de obras a almacenar, su Tiempo Estimado de transferencia en MB y el Costo Mensual por MB transferidos.</p>
+                <p>Luego, se le habilitará el segundo campo y podrá ingresar Nombre, Duración y Peso de las obras contempladas.</p>
+                <form>
+                    <fieldset>
+                        <legend><strong>Configuración del repositorio</strong></legend>
+                        <label for="cantidadObras">Cantidad de obras</label>
+                        <input type="number" id="cantidadObras" name="cantidadObras" required>
+                        
+                        <label for="tiempoTransferencia">Tiempo estimado de transferencia por MB (ms)</label>
+                        <input type="number" id="tiempoTransferencia" name="tiempoTransferencia" required>
+                        
+                        <label for="costoAlmacenamiento">Costo mensual por MB</label>
+                        <input type="number" id="costoAlmacenamiento" name="costoAlmacenamiento" required>
+                        <button type="button" id="botonConfirmar">Confirmar datos</button>
+                    </fieldset>
+                    
+                    <fieldset>
+                        <legend><strong>Ingreso de obras</strong></legend>
+                        <label for="nombreObra">Nombre de la obra</label>
+                        <input type="text" id="nombreObra" name="nombreObra" required disabled>
+                        
+                        <label for="duracionObra">Duración (minutos)</label>
+                        <input type="number" id="duracionObra" name="duracionObra" required disabled>
+                        
+                        <label for="pesoObra">Peso del archivo (MB)</label>
+                        <input type="number" id="pesoObra" name="pesoObra" required disabled>
+                    </fieldset>
+                    
+                    <button type="button" id="botonAgregar" disabled>Agregar obra</button>
+
+                    <button type="button" id="botonCalcular" disabled> Calcular resultados</button>
+                    
+                    <button type="button" id="botonReiniciar" disabled>Reiniciar</button> 
+                </form>
+
+                <div id="resultados"></div>
+            </main>
+
+            <footer>
+                <blockquote>“El lenguaje es un virus que viene del espacio exterior.” — Laurie Anderson</blockquote>
+                <address>
+                <p>Para contactarse escribir a <a href="mailto:laurie@artedigital.com">laurie@artedigital.com</a></p>
+                </address>
+            </footer>
             <script src="js/repositorio.js"></script>
         </div>
     </body>
-       
-
 </html>

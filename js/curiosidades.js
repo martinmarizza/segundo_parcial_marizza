@@ -15,5 +15,9 @@ botonDatoCurioso.addEventListener("click", function () {
 
     // CAMBIAR EL DATO EN HTML
     datoCurioso.innerHTML = datosCuriosos[posicionAleatoria];
+    datoCurioso.style.padding = "1rem";
+    datoCurioso.style.border = "0.3rem solid black";
+    datoCurioso.style.backgroundColor = "darkslategray"
+    datoCurioso.style.color = "white"
 });
 
