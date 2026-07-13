@@ -1,6 +1,8 @@
 
-/*TODO EL DOCUMENTO*/
+/* TODO EL DOCUMENTO */
 *{box-sizing: border-box}
+
+/* TITULOS Y SUBTITULOS - GOOGLE FONTS */
 h1, h2 {
     font-family: "Abel", sans-serif;
 }
@@ -10,6 +12,13 @@ h1 {
 }
 h2 {
     font-weight: 700;
+}
+/* ESPACIO H1 y H2 ACHICADO */
+header h1 {
+    margin-bottom: 0.2rem
+}
+header h2 {
+    margin-top:0
 }
 
 /* BODY */
@@ -22,7 +31,7 @@ body{
     justify-content: center;
 }
 
-/* CONTENEDOR*/
+/* CONTENEDOR */
 .contenedor {
     width: 90%;
     max-width: 1200px;
@@ -37,12 +46,16 @@ header, footer {
     color: white; 
 
 }
-/* ESPACIO H1 y H2 ACHICADO */
-header h1 {
-    margin-bottom: 0.2rem
+
+/* ESTILOS MAIL */
+address a {
+    color: white;
+    font-style: italic;
+    text-decoration: none;
 }
-header h2 {
-    margin-top:0
+address a:hover {
+    color: lime;
+    text-decoration: underline;
 }
 
 /* ESPACIADO HEADER MAIN Y FOOTER */
@@ -55,7 +68,7 @@ nav {
     background-color: white;
     padding: 0.5rem;
 }
-/* BULLETS y ESPACIADO AUTOMÁTICO*/
+/* BULLETS y ESPACIADO AUTOMÁTICO */
 nav ul {
     list-style: none;
     margin: 0;
@@ -95,36 +108,12 @@ nav a:active {
     color: rgb(0, 0, 139);
 }
 
-.tresColumnas {
-    display: flex;
-    justify-content: center;
-}
-
+/* SECTION Y MAIN - FONDO BORDE PADDING FLEX (SI CORRESPONDE) */
 section, #formularioRepositorio {
     background-color: rgba(175, 238, 238, 0.90);
     border: 0.15rem solid black;
     padding: 1.5rem;
     flex: 1;
-}
-
-.dosColumnas {
-    display: flex;
-}
-
-.columnaPrincipal {
-    flex: 1;
-}
-
-.columnaSecundaria {
-    flex: 2;
-}
-
-img {
-    width: 100%;
-    max-width: 700px;
-    height: auto;
-    display: block;
-    margin: 1rem auto;
 }
 
 /* LINEAS HORIZONTALES COLOR Y GROSOR */
@@ -134,15 +123,29 @@ hr {
     background-color: black;
 }
 
-/* ESTILOS MAIL */
-address a {
-    color: white;
-    font-style: italic;
-    text-decoration: none;
+/* LAYOUT TRES COLUMNAS */
+.tresColumnas {
+    display: flex;
+    justify-content: center;
 }
-address a:hover {
-    color: lime;
-    text-decoration: underline;
+/* LAYOUT DOS COLUMNAS - PRINCIPAL Y SECUNDARIA */
+.dosColumnas {
+    display: flex;
+}
+.columnaPrincipal {
+    flex: 1;
+}
+.columnaSecundaria {
+    flex: 2;
+}
+
+/* IMÁGENES - PROPORCION Y LAYOUT */
+img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
 }
 
 /*ESTILOS BOTONES DATOS CURIOSOS Y GALERIA*/
@@ -169,12 +172,10 @@ address a:hover {
     text-align: center;
     width: 50%;
 }
-
 #galeria article p {
     margin: 1rem 0 0;
     text-align: center;
 }
-
 /*LAYOUT GALERIA*/
 #galeria {
     display: flex;
@@ -182,7 +183,7 @@ address a:hover {
     justify-content: center;
 }
 
-/*FORMULARIO REPOSITORIO*/
+/*FORMULARIO REPOSITORIO - VISTA FORMULARIO Y ESTILO BORDE*/
 label{
     display:block;
     margin-top:1rem;
